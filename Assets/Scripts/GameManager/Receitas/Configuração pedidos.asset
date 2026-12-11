@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e25b4145c32f42b4a930badf69e9282a, type: 3}
+  m_Name: "Configura\xE7\xE3o pedidos"
+  m_EditorClassIdentifier: Assembly-CSharp::CafeOrderSettings
+  availableDrinks:
+  - {fileID: 11400000, guid: 9e86c2422348b0d48a647cf35b89af6b, type: 2}
+  availableDesserts:
+  - {fileID: 11400000, guid: de40bc78e60f2954890b66059cea2e68, type: 2}
+  minProductsPerOrder: 1
+  maxProductsPerOrder: 4
